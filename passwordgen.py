@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""passwordgen — cryptographically secure password & passphrase generator.
+"""passwordgen, cryptographically secure password & passphrase generator.
 
 Uses the `secrets` module (CSPRNG). Guarantees at least one character from
 every enabled class, and reports the Shannon entropy of the result.
